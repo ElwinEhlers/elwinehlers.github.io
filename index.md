@@ -24,7 +24,7 @@ Docker, Docker Compose, Portainer, Dockhand
 Active Directory, DNS, DHCP, TCP/IP, Pi-hole, Nginx Proxy Manager, Fritz!Box, Netzwerksicherheit
 
 **Sicherheit & Monitoring**
-Wazuh, Checkmk Raw, Backup-Strategien, Datenschutz, Log-Monitoring, System Hardening
+[Wazuh](https://github.com/ElwinEhlers/wazuh-openwebui), Checkmk Raw, Backup-Strategien, Datenschutz, Log-Monitoring, System Hardening
 
 **Storage**
 TrueNAS, ZFS
@@ -40,6 +40,10 @@ Paperless-ngx, RustDesk, Organizr, Remedy, Zammad, PatchMon, Headscale, GitHub, 
 Fertige `docker-compose.yml`-Dateien für Self-Hosted Services.
 Enthält eine Setup-Anleitung für Docker und Portainer auf Debian.
 Deckt Services wie PDFCraft, Nginx Proxy Manager und mehr ab.
+
+### [Wazuh-Analyse für Open WebUI](https://github.com/ElwinEhlers/wazuh-openwebui)
+Bewertet Schwachstellen-Meldungen aus Wazuh auf Debian/Ubuntu direkt im Chat von Open WebUI: Ampel 🟢/🟡/🔴, Begründung und passende Prüfbefehle.
+Die Regeln (Versionen, Debian-Backports, Kernel-Treiber, offene Ports) stecken in Python, ein lokales Sprachmodell schreibt nur eine kurze Erklärung – Antwort in etwa einer Sekunde.
 
 ### [Tideup Tracker Nordsee](https://tideup.de)
 Live-Pegelstände und Gezeiten für zehn Stationen an der Nordsee, u. a. Bremerhaven, Cuxhaven, Wilhelmshaven, Helgoland und Sylt.
