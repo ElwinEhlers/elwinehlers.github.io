@@ -36,10 +36,10 @@ Paperless-ngx, RustDesk, Organizr, Remedy, Zammad, PatchMon, Headscale, GitHub, 
 
 ## Projekte
 
-### [docker-Portainer-yml](https://github.com/ElwinEhlers/docker-Portainer-yml)
-Fertige `docker-compose.yml`-Dateien für Self-Hosted Services.
-Enthält eine Setup-Anleitung für Docker und Portainer auf Debian.
-Deckt Services wie PDFCraft, Nginx Proxy Manager und mehr ab.
+### [docker-stacks-yml](https://github.com/ElwinEhlers/docker-stacks-yml)
+Fertige `docker-compose.yml`-Dateien für selbst gehostete Dienste.
+Enthält eine Setup-Anleitung für Docker und Dockhand auf Debian.
+Deckt Services wie Nginx Proxy Manager, Authelia (2FA), Homepage, PDFCraft und mehr ab.
 
 ### [Wazuh-Analyse für Open WebUI](https://github.com/ElwinEhlers/wazuh-openwebui)
 Bewertet Schwachstellen-Meldungen aus Wazuh auf Debian/Ubuntu direkt im Chat von Open WebUI: Ampel 🟢/🟡/🔴, Begründung und passende Prüfbefehle.
