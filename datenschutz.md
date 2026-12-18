@@ -74,8 +74,8 @@ Da ich selbst keine Besucherdaten speichere, kann ich zu den Server-Logfiles in 
 
 Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Zuständig ist beispielsweise:
 
-Die Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien Hansestadt Bremen  
-Arndtstraße 1, 27570 Bremerhaven  
+Der Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien Hansestadt Bremen  
+Georgstraße 122–124, 27570 Bremerhaven  
 [https://www.datenschutz.bremen.de](https://www.datenschutz.bremen.de)
 
 ## 7. Aktualität
